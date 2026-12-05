@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "淘宝 / 天猫 · 可见评论摘录",
+  "description": "在商品详情页手动摘录已经展示的评价，在本机按商品保存、去重并导出。",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_title": "摘录当前商品的评价", "default_popup": "popup.html"}
+}
